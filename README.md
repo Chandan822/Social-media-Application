@@ -2,32 +2,28 @@
 
 A full-stack social media feed application built with React, Node.js, Express, and MySQL.
 
-## Features
+---
 
-- 🔐 JWT-based authentication with bcrypt password hashing
-- 📝 Create, view, and delete posts with images/videos
-- 💬 Comment on posts with nested reply support
-- ❤️ Like posts and comments
-- 👥 Friend request system
-- 🔔 Real-time notifications
-- 📊 Admin statistics dashboard
-- 📱 Responsive UI with Tailwind CSS
+### 🚀 Key Highlights & Functionalities
 
-## Tech Stack
+- **User Authentication & Profiles**: Secure registration, login, and profile pages using JWT (JSON Web Tokens) and bcrypt for password hashing.
+- **Social Feed & Interaction**: Post creation with image/video upload capabilities, real-time feed updates, likes, and comments (with nested reply support).
+- **Friend & Follower System**: Robust system supporting user search, sending friend requests, accepting/rejecting requests, and showing friend lists.
+- **Real-Time Notification Engine**: Instant triggers and updates for actions such as receiving a comment, post likes, or friend requests.
+- **Admin Dashboard**: Aggregates platform statistics and insights using optimized database stored procedures and triggers.
 
-### Frontend
-- React (Vite)
-- Tailwind CSS
-- React Router v6
-- Axios
-- React Query (TanStack Query)
+### 🛠️ Core Tools & Technology Stack
 
-### Backend
-- Node.js + Express
-- Knex.js for migrations and query building
-- MySQL 8.0
-- JWT for authentication
-- bcrypt for password hashing
+| Layer | Technology | Primary Purpose |
+| :--- | :--- | :--- |
+| **Frontend** | React (Vite), Tailwind CSS, React Router v6 | User Interface, Responsive layout, State management |
+| **Frontend Utilities** | Axios, React Query (TanStack) | API integration and efficient data fetching/caching |
+| **Backend API** | Node.js, Express | RESTful API routing, Controllers, Middleware |
+| **Database** | MySQL 8.0, Knex.js | Relational data persistence, schema migrations, and seeding |
+| **Security** | JWT, bcrypt | User authorization, secure password storage |
+| **Testing** | Vitest (Frontend), Jest (Backend) | Test coverage and API assertion validation |
+
+---
 
 ## Project Structure
 
